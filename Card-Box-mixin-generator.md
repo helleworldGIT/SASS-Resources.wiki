@@ -23,7 +23,7 @@ I usually use this with an additional *padding* variable because I like my conte
 
 ```scss
 .menu{
-   @include cardgenerator(200px,200px,black,15px); //Just introduce the vañues you want to create the box/card!
+   @include cardgenerator(200px,200px,black,15px); //Just introduce the values you want to create the box/card!
 }
 .custom_ad_box{
    @include cardgenerator(800px,800px,transparent,0px);

@@ -1,6 +1,6 @@
 ### Sample of how to declare a custom font-face in SASS:
 
-```css
+```scss
 // == VARIABLE ==
 $customfont: CustomFont;
 

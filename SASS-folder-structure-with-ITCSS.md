@@ -6,7 +6,7 @@ I like the ITCSS style.
 
 This is a way of organizing the structure of your styles in a project. [Here](https://www.xfive.co/blog/itcss-scalable-maintainable-css-architecture/) you'll find a nice article about it. I use my own version of it (as most of users I suppose).
 
-ITCSS main guide I use:
+ITCSS main guide I use (and their original names):
 ```scss
 [] Settings file: All variables.
 [] Tools file: All mixins.

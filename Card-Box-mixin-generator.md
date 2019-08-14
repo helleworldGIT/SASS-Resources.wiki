@@ -1,6 +1,7 @@
 ### Here you have a mixin that creates boxes or cards as you need:
 
 ```scss
+//In your mixin.scss or wherever you're creating your mixins
 @mixin cardgenerator ($width, $height, $bck-color){
    width: $width;
    height: $height;
@@ -11,6 +12,7 @@
 I usually use this with an additional *padding* variable because I like my content to have padding:
 
 ```scss
+//In your mixin.scss or wherever you're creating your mixins
 @mixin cardgenerator ($width, $height, $bck-color,$padding){
    width: $width;
    height: $height;
@@ -22,6 +24,7 @@ I usually use this with an additional *padding* variable because I like my conte
 ### Usage:
 
 ```scss
+//In your main.scss or wherever you're declaring your styles
 .menu{
    @include cardgenerator(200px,200px,black,15px); //Just introduce the values you want to create the box/card!
 }

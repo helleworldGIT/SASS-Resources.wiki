@@ -9,7 +9,7 @@ You'll need the following structure:
 
 This means you (obviously) need the **.scss** file where you'll write your scss/sass code and your **.css** file where scss/sass must be writen in.
 
-Open your console and write:
+Open the project in your console and write:
 ```
 sass main.css:main.scss --watch
 ```

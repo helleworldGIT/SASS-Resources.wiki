@@ -6,7 +6,7 @@
 
 (3) Write:
 ```
-npm install --save-dev -g sass
+npm --save-dev install -g sass
 ```
 
 (4) Done, you can start.

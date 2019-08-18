@@ -11,7 +11,7 @@ This means you (obviously) need the **.scss** file where you'll write your scss/
 
 Open the project in your console and write:
 ```
-sass main.css:main.scss --watch
+sass main.scss:main.css --watch
 ```
 
 Now SASS will be autocompiled everytime you save (ctrl+s) or file->save your styles. Just make sure to use ctrol+c+s to stop the script before closing your project.

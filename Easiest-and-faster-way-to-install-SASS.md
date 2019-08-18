@@ -10,3 +10,5 @@ npm install --save-dev -g sass
 ```
 
 (4) Done, you can start.
+
+You can also use a command for SASS to auto-compile everytime you save (ctrol+s) your file: [Here](https://github.com/helleworldGIT/SASS-Resources/wiki/Auto-compile-command-for-SASS)
